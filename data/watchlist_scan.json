@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T19:23:34",
+  "generated_at": "2026-12-28T23:27:26",
   "mode": "deep",
   "backfill_window": {
-    "start": "2026-12-10",
-    "end": "2026-12-24"
+    "start": "2026-12-13",
+    "end": "2026-12-27"
   },
   "universe_size": 0,
   "source_date_range": {
